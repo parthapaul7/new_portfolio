@@ -5,14 +5,11 @@
             <img class="icons" src="@/assets/images/emailLogo.svg" alt="Email">
             <div>
                 <a href="mailto:parthapaul.chem@gmail.com">parthapaul.chem@gmail.com</a>
-                <br>
-                <a href="mailto:pparthapaul11@gmail.com">pparthapaul11@gmail.com</a>
             </div>
         </div>
         <div class="groups">
             <img class="icons" src="@/assets/images/callIcon.svg" alt="phone">
             <div>
-                <a href="tel:+919957970250">+91 9957970250</a>
             </div>
         </div>
         <a href=""

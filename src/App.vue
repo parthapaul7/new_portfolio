@@ -1,6 +1,5 @@
 <template>
   <div>
-    <span>Hi this is partha</span>
     <Navbar/>
     <Home/>
     <AboutMe/>
