@@ -6,15 +6,15 @@
       <div class="desc">
        {{project.Description}} 
       </div>
-      <div class="buttons">
+      <!-- <div class="buttons">
         <ButtonFilled v-if="project.certificate" name="Certificate" :navTo="project.certificate" />
         <ButtonFilled v-if="project.githubUrl" name="GitHub Repo" :navTo="project.githubUrl" />
         <button-outline v-if="project.projectUrl" name="Visit Website" :navTo="project.projectUrl" />
-      </div>
+      </div> -->
     </div>
-    <div class="right">
+    <!-- <div v-if="project.images" class="right">
         <img :src="baseFileUrl+project?.images.data[0].attributes.url" alt="project image">
-    </div>
+    </div> -->
   </div>
 </template>
 <script>

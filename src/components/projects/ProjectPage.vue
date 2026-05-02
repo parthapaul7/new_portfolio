@@ -1,13 +1,25 @@
 <template>
+    <section class="main" id="Research Papers">
+        <h1 class="heading">{{"<Research Papers/>"}}</h1>
+        <div class="underline"></div>
+        <div v-for="paper in papers" :key="paper.id">
+            <h3>{{ paper.title }}</h3>
+            <p>{{ paper.authors }} ({{ paper.year }})</p>
+        </div>
+    </section>
     <section class="main" id="projects">
         <h1 class="heading">{{"<Projects/>"}}</h1>
         <div class="underline"></div>
+        <!-- <div>{{ projects.data.length }}</div> -->
         <project-card v-for="project,id in projects.data" :key="id" :project="project.attributes"/>
     </section>
 </template>
 <script>
-import axios from 'axios';
+
 import ProjectCard from './ProjectCard.vue';
+import projectsData from './data.json'
+import papersData from './papers.json'
+
 const baseUrl = 'demo' 
 
 const getData = async () => {
@@ -21,12 +33,15 @@ export default {
     name:"ProjectPage",
     data(){
         return{
-            projects:[]
+            projects:[],
+            papers:[]
         }
     },
 
     async mounted(){
-        this.projects = await getData();
+        // Sort projects (since your API used sort[Index])
+        this.projects = projectsData
+        this.papers = papersData.data
     }
 }
 </script>

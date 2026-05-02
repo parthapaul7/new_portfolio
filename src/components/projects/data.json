@@ -1,9 +1,21 @@
-[
+{
+  "data": [
     {
-        "type": "Feature",
-        "name": "Puerto Rico",
-        "description": "Puerto Rico",
-        "githubLink": "",
-        "siteLink": ""
+      "id": 1,
+      "attributes": {
+        "type":"website",
+        "title": "Project Title",
+        "Description": "Some description",
+        "certificate":"Na",
+        "ProjectUrl":"",
+        "githubUrl":"Na",
+        "Index": 1,
+        "images": [
+          {
+            "url": "/img/project1.png"
+          }
+        ]
+      }
     }
-]
+  ]
+}
